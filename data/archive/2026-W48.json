@@ -1,0 +1,111 @@
+{
+  "weekKey": "2026-W48",
+  "weekLabel": "26 nov–2 dic",
+  "generatedAt": "2026-11-26T21:14:53.801Z",
+  "picks": [
+    {
+      "title": "Iron Man",
+      "original": "",
+      "director": "Jon Favreau",
+      "type": "plataforma",
+      "genre": "Acción",
+      "duration": 126,
+      "venue": "Disney Plus",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.7 · Metascore 79 · 29.3k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.9,
+      "lbCount": "29.3k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1726"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt0371746/"
+        }
+      ],
+      "tmdbId": 1726
+    },
+    {
+      "title": "Los Juegos del Hambre: En llamas",
+      "original": "The Hunger Games: Catching Fire",
+      "director": "Francis Lawrence",
+      "type": "plataforma",
+      "genre": "Aventura",
+      "duration": 146,
+      "venue": "MovistarTV",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.4 · Metascore 76 · 19.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.74,
+      "lbCount": "19.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/101299"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt1951264/"
+        }
+      ],
+      "tmdbId": 101299
+    },
+    {
+      "title": "Mosquito Bowl: Un partido en plena guerra",
+      "original": "The Mosquito Bowl",
+      "director": "Peter Berg",
+      "type": "plataforma",
+      "genre": "Bélica",
+      "duration": 128,
+      "venue": "Netflix",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.4 · 27 votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.7,
+      "lbCount": "27 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/yWhMnr8pkhgZ1rGlj4z2dxLbS99.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1458300"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt36413910/"
+        }
+      ],
+      "tmdbId": 1458300
+    },
+    {
+      "title": "Yo soy Rocky",
+      "original": "I Play Rocky",
+      "director": "Peter Farrelly",
+      "type": "cine",
+      "genre": "Drama",
+      "duration": 128,
+      "venue": "Cines (AR)",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.3 · 79 votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.17,
+      "lbCount": "79 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1286656"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt11995650/"
+        }
+      ],
+      "tmdbId": 1286656
+    }
+  ]
+}

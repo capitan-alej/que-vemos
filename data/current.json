@@ -1,111 +1,111 @@
 {
-  "weekKey": "2026-W48",
-  "weekLabel": "26 nov–2 dic",
-  "generatedAt": "2026-11-26T21:14:53.801Z",
+  "weekKey": "2026-W49",
+  "weekLabel": "3 dic–9 dic",
+  "generatedAt": "2026-12-04T07:40:01.125Z",
   "picks": [
     {
-      "title": "Iron Man",
-      "original": "",
-      "director": "Jon Favreau",
+      "title": "Dune: Parte dos",
+      "original": "Dune: Part Two",
+      "director": "Denis Villeneuve",
       "type": "plataforma",
-      "genre": "Acción",
-      "duration": 126,
-      "venue": "Disney Plus",
-      "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 7.7 · Metascore 79 · 29.3k votos",
-      "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.9,
-      "lbCount": "29.3k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
-      "sources": [
-        {
-          "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1726"
-        },
-        {
-          "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt0371746/"
-        }
-      ],
-      "tmdbId": 1726
-    },
-    {
-      "title": "Los Juegos del Hambre: En llamas",
-      "original": "The Hunger Games: Catching Fire",
-      "director": "Francis Lawrence",
-      "type": "plataforma",
-      "genre": "Aventura",
-      "duration": 146,
+      "genre": "Ciencia ficción",
+      "duration": 167,
       "venue": "MovistarTV",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 7.4 · Metascore 76 · 19.1k votos",
+      "criticScore": "TMDB 8.1 · Metascore 79 · 9.1k votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.74,
-      "lbCount": "19.1k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+      "lbScore": 4.05,
+      "lbCount": "9.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/101299"
+          "url": "https://www.themoviedb.org/movie/693134"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt1951264/"
+          "url": "https://www.imdb.com/title/tt15239678/"
         }
       ],
-      "tmdbId": 101299
+      "tmdbId": 693134
     },
     {
-      "title": "Mosquito Bowl: Un partido en plena guerra",
-      "original": "The Mosquito Bowl",
-      "director": "Peter Berg",
+      "title": "El camino del pequeño guerrero",
+      "original": "Way of the Warrior Kid",
+      "director": "McG",
       "type": "plataforma",
-      "genre": "Bélica",
-      "duration": 128,
-      "venue": "Netflix",
+      "genre": "Drama",
+      "duration": 107,
+      "venue": "Apple TV",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 7.4 · 27 votos",
+      "criticScore": "TMDB 8.0 · 136 votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.7,
-      "lbCount": "27 votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/yWhMnr8pkhgZ1rGlj4z2dxLbS99.jpg",
+      "lbScore": 3.98,
+      "lbCount": "136 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1458300"
+          "url": "https://www.themoviedb.org/movie/1280115"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt36413910/"
+          "url": "https://www.imdb.com/title/tt32213169/"
         }
       ],
-      "tmdbId": 1458300
+      "tmdbId": 1280115
     },
     {
-      "title": "Yo soy Rocky",
-      "original": "I Play Rocky",
-      "director": "Peter Farrelly",
+      "title": "Dune",
+      "original": "",
+      "director": "Denis Villeneuve",
+      "type": "plataforma",
+      "genre": "Ciencia ficción",
+      "duration": 155,
+      "venue": "MovistarTV",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.8 · Metascore 74 · 16.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.86,
+      "lbCount": "16.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/438631"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt1160419/"
+        }
+      ],
+      "tmdbId": 438631
+    },
+    {
+      "title": "Old Boy",
+      "original": "올드보이",
+      "director": "Park Chan-wook",
       "type": "cine",
-      "genre": "Drama",
-      "duration": 128,
+      "genre": "Suspense",
+      "duration": 119,
       "venue": "Cines (AR)",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 8.3 · 79 votos",
+      "criticScore": "TMDB 8.2 · Metascore 78 · 10.5k votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 4.17,
-      "lbCount": "79 votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+      "lbScore": 4.06,
+      "lbCount": "10.5k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1286656"
+          "url": "https://www.themoviedb.org/movie/670"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt11995650/"
+          "url": "https://www.imdb.com/title/tt0364569/"
         }
       ],
-      "tmdbId": 1286656
+      "tmdbId": 670
     }
   ]
 }
