@@ -1,111 +1,111 @@
 {
-  "weekKey": "2026-W49",
-  "weekLabel": "3 dic–9 dic",
-  "generatedAt": "2026-12-04T07:40:01.125Z",
+  "weekKey": "2026-W50",
+  "weekLabel": "10 dic–16 dic",
+  "generatedAt": "2026-12-11T05:38:07.197Z",
   "picks": [
     {
-      "title": "Dune: Parte dos",
-      "original": "Dune: Part Two",
-      "director": "Denis Villeneuve",
-      "type": "plataforma",
-      "genre": "Ciencia ficción",
-      "duration": 167,
-      "venue": "MovistarTV",
-      "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 8.1 · Metascore 79 · 9.1k votos",
-      "scoreLabel": "Puntaje combinado",
-      "lbScore": 4.05,
-      "lbCount": "9.1k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "sources": [
-        {
-          "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/693134"
-        },
-        {
-          "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt15239678/"
-        }
-      ],
-      "tmdbId": 693134
-    },
-    {
-      "title": "El camino del pequeño guerrero",
-      "original": "Way of the Warrior Kid",
-      "director": "McG",
+      "title": "El padrino",
+      "original": "The Godfather",
+      "director": "Francis Ford Coppola",
       "type": "plataforma",
       "genre": "Drama",
-      "duration": 107,
-      "venue": "Apple TV",
+      "duration": 175,
+      "venue": "Paramount Plus",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 8.0 · 136 votos",
+      "criticScore": "TMDB 8.7 · RT 97% · Metascore 100 · 24.2k votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.98,
-      "lbCount": "136 votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "lbScore": 4.66,
+      "lbCount": "24.2k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1280115"
+          "url": "https://www.themoviedb.org/movie/238"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt32213169/"
+          "url": "https://www.imdb.com/title/tt0068646/"
         }
       ],
-      "tmdbId": 1280115
+      "tmdbId": 238
     },
     {
-      "title": "Dune",
-      "original": "",
-      "director": "Denis Villeneuve",
+      "title": "Cadena perpetua",
+      "original": "The Shawshank Redemption",
+      "director": "Frank Darabont",
       "type": "plataforma",
-      "genre": "Ciencia ficción",
-      "duration": 155,
-      "venue": "MovistarTV",
+      "genre": "Drama",
+      "duration": 143,
+      "venue": "Netflix",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 7.8 · Metascore 74 · 16.1k votos",
+      "criticScore": "TMDB 8.7 · RT 89% · Metascore 82 · 32.1k votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.86,
-      "lbCount": "16.1k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "lbScore": 4.37,
+      "lbCount": "32.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/438631"
+          "url": "https://www.themoviedb.org/movie/278"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt1160419/"
+          "url": "https://www.imdb.com/title/tt0111161/"
         }
       ],
-      "tmdbId": 438631
+      "tmdbId": 278
     },
     {
-      "title": "Old Boy",
-      "original": "올드보이",
-      "director": "Park Chan-wook",
+      "title": "Oppenheimer",
+      "original": "",
+      "director": "Christopher Nolan",
+      "type": "plataforma",
+      "genre": "Drama",
+      "duration": 181,
+      "venue": "Universal+ Amazon Channel",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.0 · RT 93% · Metascore 90 · 13.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.29,
+      "lbCount": "13.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/872585"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt15398776/"
+        }
+      ],
+      "tmdbId": 872585
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "original": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
       "type": "cine",
-      "genre": "Suspense",
-      "duration": 119,
+      "genre": "Ciencia ficción",
+      "duration": 165,
       "venue": "Cines (AR)",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 8.2 · Metascore 78 · 10.5k votos",
+      "criticScore": "TMDB 8.8 · 14 votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 4.06,
-      "lbCount": "10.5k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg",
+      "lbScore": 4.4,
+      "lbCount": "14 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/670"
+          "url": "https://www.themoviedb.org/movie/1003596"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt0364569/"
+          "url": "https://www.imdb.com/title/tt21357150/"
         }
       ],
-      "tmdbId": 670
+      "tmdbId": 1003596
     }
   ]
 }

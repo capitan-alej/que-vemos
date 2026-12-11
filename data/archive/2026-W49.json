@@ -1,0 +1,111 @@
+{
+  "weekKey": "2026-W49",
+  "weekLabel": "3 dic–9 dic",
+  "generatedAt": "2026-12-04T07:40:01.125Z",
+  "picks": [
+    {
+      "title": "Dune: Parte dos",
+      "original": "Dune: Part Two",
+      "director": "Denis Villeneuve",
+      "type": "plataforma",
+      "genre": "Ciencia ficción",
+      "duration": 167,
+      "venue": "MovistarTV",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.1 · Metascore 79 · 9.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.05,
+      "lbCount": "9.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/693134"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt15239678/"
+        }
+      ],
+      "tmdbId": 693134
+    },
+    {
+      "title": "El camino del pequeño guerrero",
+      "original": "Way of the Warrior Kid",
+      "director": "McG",
+      "type": "plataforma",
+      "genre": "Drama",
+      "duration": 107,
+      "venue": "Apple TV",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.0 · 136 votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.98,
+      "lbCount": "136 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1280115"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt32213169/"
+        }
+      ],
+      "tmdbId": 1280115
+    },
+    {
+      "title": "Dune",
+      "original": "",
+      "director": "Denis Villeneuve",
+      "type": "plataforma",
+      "genre": "Ciencia ficción",
+      "duration": 155,
+      "venue": "MovistarTV",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.8 · Metascore 74 · 16.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.86,
+      "lbCount": "16.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/438631"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt1160419/"
+        }
+      ],
+      "tmdbId": 438631
+    },
+    {
+      "title": "Old Boy",
+      "original": "올드보이",
+      "director": "Park Chan-wook",
+      "type": "cine",
+      "genre": "Suspense",
+      "duration": 119,
+      "venue": "Cines (AR)",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.2 · Metascore 78 · 10.5k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.06,
+      "lbCount": "10.5k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/670"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt0364569/"
+        }
+      ],
+      "tmdbId": 670
+    }
+  ]
+}
