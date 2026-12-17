@@ -1,0 +1,111 @@
+{
+  "weekKey": "2026-W50",
+  "weekLabel": "10 dic–16 dic",
+  "generatedAt": "2026-12-11T05:38:07.197Z",
+  "picks": [
+    {
+      "title": "El padrino",
+      "original": "The Godfather",
+      "director": "Francis Ford Coppola",
+      "type": "plataforma",
+      "genre": "Drama",
+      "duration": 175,
+      "venue": "Paramount Plus",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.7 · RT 97% · Metascore 100 · 24.2k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.66,
+      "lbCount": "24.2k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/238"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt0068646/"
+        }
+      ],
+      "tmdbId": 238
+    },
+    {
+      "title": "Cadena perpetua",
+      "original": "The Shawshank Redemption",
+      "director": "Frank Darabont",
+      "type": "plataforma",
+      "genre": "Drama",
+      "duration": 143,
+      "venue": "Netflix",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.7 · RT 89% · Metascore 82 · 32.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.37,
+      "lbCount": "32.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/278"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt0111161/"
+        }
+      ],
+      "tmdbId": 278
+    },
+    {
+      "title": "Oppenheimer",
+      "original": "",
+      "director": "Christopher Nolan",
+      "type": "plataforma",
+      "genre": "Drama",
+      "duration": 181,
+      "venue": "Universal+ Amazon Channel",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.0 · RT 93% · Metascore 90 · 13.1k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.29,
+      "lbCount": "13.1k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/872585"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt15398776/"
+        }
+      ],
+      "tmdbId": 872585
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "original": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "type": "cine",
+      "genre": "Ciencia ficción",
+      "duration": 165,
+      "venue": "Cines (AR)",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 8.8 · 14 votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 4.4,
+      "lbCount": "14 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1003596"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt21357150/"
+        }
+      ],
+      "tmdbId": 1003596
+    }
+  ]
+}
