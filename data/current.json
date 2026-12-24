@@ -1,111 +1,111 @@
 {
-  "weekKey": "2026-W51",
-  "weekLabel": "17 dic–23 dic",
-  "generatedAt": "2026-12-17T17:49:29.930Z",
+  "weekKey": "2026-W52",
+  "weekLabel": "24 dic–30 dic",
+  "generatedAt": "2026-12-24T18:32:48.525Z",
   "picks": [
     {
-      "title": "Origen",
-      "original": "Inception",
-      "director": "Christopher Nolan",
-      "type": "plataforma",
-      "genre": "Acción",
-      "duration": 148,
-      "venue": "MovistarTV",
-      "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 8.4 · RT 86% · Metascore 74 · 41k votos",
-      "scoreLabel": "Puntaje combinado",
-      "lbScore": 4.14,
-      "lbCount": "41k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/tXQvtRWfkUUnWJAn2tN3jERIUG.jpg",
-      "sources": [
-        {
-          "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/27205"
-        },
-        {
-          "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt1375666/"
-        }
-      ],
-      "tmdbId": 27205
-    },
-    {
-      "title": "Vengadores",
-      "original": "The Avengers",
-      "director": "Joss Whedon",
-      "type": "plataforma",
-      "genre": "Ciencia ficción",
-      "duration": 143,
-      "venue": "Disney Plus",
-      "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 8.1 · RT 91% · Metascore 69 · 40.7k votos",
-      "scoreLabel": "Puntaje combinado",
-      "lbScore": 4.02,
-      "lbCount": "40.7k votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ugX4WZJO3jEvTOerctAWJLinujo.jpg",
-      "sources": [
-        {
-          "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/24428"
-        },
-        {
-          "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt0848228/"
-        }
-      ],
-      "tmdbId": 24428
-    },
-    {
-      "title": "En nombre de otro",
+      "title": "Ray Gunn",
       "original": "",
-      "director": "Oriol Paulo",
+      "director": "Brad Bird",
       "type": "plataforma",
-      "genre": "Misterio",
-      "duration": 126,
+      "genre": "Animación",
+      "duration": 120,
       "venue": "Netflix",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 7.9 · 161 votos",
+      "criticScore": "TMDB 7.9 · RT 90% · Metascore 72 · 315 votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.95,
-      "lbCount": "161 votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "lbScore": 3.96,
+      "lbCount": "315 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/1623160"
+          "url": "https://www.themoviedb.org/movie/940009"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt38973703/"
+          "url": "https://www.imdb.com/title/tt18270542/"
         }
       ],
-      "tmdbId": 1623160
+      "tmdbId": 940009
     },
     {
-      "title": "Ramayana: El Nacimiento de una Leyenda",
-      "original": "रामायणम्",
-      "director": "Nitesh Tiwari",
-      "type": "cine",
-      "genre": "Acción",
-      "duration": 201,
-      "venue": "Cines (AR)",
+      "title": "Las nuevas desventuras de Cliff Booth",
+      "original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "director": "David Fincher",
+      "type": "plataforma",
+      "genre": "Suspense",
+      "duration": 141,
+      "venue": "Netflix",
       "criticLabel": "Puntaje combinado",
-      "criticScore": "TMDB 7.3 · RT 79% · 99 votos",
+      "criticScore": "TMDB 7.5 · RT 77% · Metascore 68 · 145 votos",
       "scoreLabel": "Puntaje combinado",
-      "lbScore": 3.81,
-      "lbCount": "99 votos",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+      "lbScore": 3.7,
+      "lbCount": "145 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
       "sources": [
         {
           "label": "TMDB",
-          "url": "https://www.themoviedb.org/movie/656908"
+          "url": "https://www.themoviedb.org/movie/1457866"
         },
         {
           "label": "IMDb",
-          "url": "https://www.imdb.com/title/tt27988879/"
+          "url": "https://www.imdb.com/title/tt36408401/"
         }
       ],
-      "tmdbId": 656908
+      "tmdbId": 1457866
+    },
+    {
+      "title": "Solo en casa",
+      "original": "Home Alone",
+      "director": "Chris Columbus",
+      "type": "plataforma",
+      "genre": "Comedia",
+      "duration": 102,
+      "venue": "Disney Plus",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.5 · RT 66% · Metascore 63 · 13.4k votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.53,
+      "lbCount": "13.4k votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/771"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt0099785/"
+        }
+      ],
+      "tmdbId": 771
+    },
+    {
+      "title": "Dune: Parte tres",
+      "original": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "type": "cine",
+      "genre": "Ciencia ficción",
+      "duration": 150,
+      "venue": "Cines (AR)",
+      "criticLabel": "Puntaje combinado",
+      "criticScore": "TMDB 7.4 · Metascore 67 · 713 votos",
+      "scoreLabel": "Puntaje combinado",
+      "lbScore": 3.66,
+      "lbCount": "713 votos",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "sources": [
+        {
+          "label": "TMDB",
+          "url": "https://www.themoviedb.org/movie/1170608"
+        },
+        {
+          "label": "IMDb",
+          "url": "https://www.imdb.com/title/tt31378509/"
+        }
+      ],
+      "tmdbId": 1170608
     }
   ]
 }
